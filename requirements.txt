@@ -1,0 +1,7 @@
+pandas
+numpy
+google-genai
+faiss-cpu
+yfinance
+sentence-transformers
+langchain-text-splitters

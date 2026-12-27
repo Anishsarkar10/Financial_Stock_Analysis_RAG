@@ -41,22 +41,6 @@ Financial_Stock_Analysis_RAG/
 └── .gitignore
 ```
 
-## Installation
-
-Clone the repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Open the Jupyter Notebook and execute the cells sequentially.
-
 ## Example Use Case
 
 The system can answer questions such as:
